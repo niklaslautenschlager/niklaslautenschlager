@@ -22,11 +22,11 @@ Focused on building reliable software with Angular and Springboot environments, 
 
 ### Projects
 
-| Project | Description | Tech | Status | AI-Assisted |
-|:--------|:------------|:-----|:-------|:-------------|
-|  [*STYX* ⭐](https://github.com/niklaslautenschlager/Styx) | Multi-Vendor AI Council Terminal App | `JavaScript` | `Developing` | `YES` |
-|  [*Hades* ⭐](https://github.com/niklaslautenschlager/Hades) | Centralised Study App | `Typescript` | `Developing` | `YES` |
-| [*void-auto-setup2*](https://github.com/niklaslautenschlager/void-auto-setup2) | Automated setup script for Void Linux | `Shell` | `Maintaining` | `YES` |
+| Project | Description | Tech | Status |
+|:--------|:------------|:-----|:-------|
+|  [*STYX* ⭐](https://github.com/niklaslautenschlager/Styx) | Multi-Vendor AI Council Terminal App | `JavaScript` | `Developing` |
+|  [*Hades* ⭐](https://github.com/niklaslautenschlager/Hades) | Centralised Study App | `Typescript` | `Developing` |
+| [*void-auto-setup2*](https://github.com/niklaslautenschlager/void-auto-setup2) | Automated setup script for Void Linux | `Shell` | `Maintaining` |
 
 
 
